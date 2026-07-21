@@ -16,9 +16,9 @@ app.use(cors());
 app.use(express.json());
 
 app.use(session({
-    secret: "salesconnect-secret",
+    secret: process.env.SESSION_SECRET || "salesconnect-secret",
     resave: false,
-    saveUninitialized: true
+    saveUninitialized: false
 }));
 
 app.use("/auth", authRoutes);
