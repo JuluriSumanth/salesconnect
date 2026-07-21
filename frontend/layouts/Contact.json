@@ -1,0 +1,53 @@
+{
+    "titleField": "Name",
+
+    "subtitleField": "Title",
+
+    "create":[
+
+        {
+
+            "section":"General",
+
+            "fields":[
+
+                "FirstName",
+
+                "LastName",
+
+                "AccountId",
+
+                "Title",
+
+                "Department",
+
+                "Phone",
+
+                "MobilePhone",
+
+                "Email"
+
+            ]
+
+        },
+
+        {
+
+            "section":"Address",
+
+            "fields":[
+
+                "MailingStreet",
+
+                "MailingCity",
+
+                "MailingState",
+
+                "MailingCountry"
+
+            ]
+
+        }
+
+    ]
+}

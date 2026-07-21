@@ -1,0 +1,98 @@
+{
+    "titleField": "Name",
+
+    "subtitleField": "Type",
+
+    "create": [
+
+        {
+            "section": "General",
+
+            "fields": [
+
+                "Name",
+                "Type",
+                "Phone",
+                "Website",
+                "Industry"
+
+            ]
+        },
+
+        {
+            "section": "Address",
+
+            "fields": [
+
+                "BillingStreet",
+                "BillingCity",
+                "BillingState",
+                "BillingCountry"
+
+            ]
+        }
+
+    ],
+
+    "edit": [
+
+        {
+            "section": "General",
+
+            "fields": [
+
+                "Name",
+                "Type",
+                "Phone",
+                "Website",
+                "Industry"
+
+            ]
+        },
+
+        {
+            "section": "Address",
+
+            "fields": [
+
+                "BillingStreet",
+                "BillingCity",
+                "BillingState",
+                "BillingCountry"
+
+            ]
+        }
+
+    ],
+
+    "detail": [
+
+        {
+            "section": "General",
+
+            "fields": [
+
+                "Name",
+                "Type",
+                "Phone",
+                "Website",
+                "Industry"
+
+            ]
+        },
+
+        {
+            "section": "Address",
+
+            "fields": [
+
+                "BillingStreet",
+                "BillingCity",
+                "BillingState",
+                "BillingCountry"
+
+            ]
+        }
+
+    ]
+}

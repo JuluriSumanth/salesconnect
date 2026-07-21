@@ -1,0 +1,33 @@
+{
+    "titleField":"Name",
+
+    "subtitleField":"Status",
+
+    "create":[
+
+        {
+
+            "section":"Lead Information",
+
+            "fields":[
+
+                "FirstName",
+
+                "LastName",
+
+                "Company",
+
+                "Status",
+
+                "Phone",
+
+                "MobilePhone",
+
+                "Email"
+
+            ]
+
+        }
+
+    ]
+}

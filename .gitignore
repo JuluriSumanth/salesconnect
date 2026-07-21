@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+backend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build folders
+dist/
+build/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# Capacitor generated files
+android/capacitor-cordova-android-plugins/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+
+# Temporary files
+*.tmp
